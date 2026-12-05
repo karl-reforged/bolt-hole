@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "published_at": "2026-11-29T06:09:37+11:00",
-  "search_at": "2026-11-29T06:09:36.763138",
-  "search_display": "29 November 2026 · 6:09am",
+  "published_at": "2026-12-06T06:10:44+11:00",
+  "search_at": "2026-12-06T06:10:43.528495",
+  "search_display": "6 December 2026 · 6:10am",
   "inventory": {
-    "available": 205,
-    "archived": 148,
-    "possibly_unavailable": 28,
+    "available": 204,
+    "archived": 155,
+    "possibly_unavailable": 25,
     "under_offer": 1,
     "sources": {
       "domain_web": 151,
       "elders": 3,
-      "farmbuy": 4,
+      "farmbuy": 3,
       "rea_apify": 47
     },
     "source_count": 4,
     "automated_feed_count": 5
   },
   "run": {
-    "scanned": 647,
-    "passed_gates": 188,
+    "scanned": 642,
+    "passed_gates": 187,
     "pass_rate": 29.1,
     "source_failures": []
   },
